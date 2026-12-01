@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#F1F2FF">
+  <meta name="description" content="Portofolio Tri Ahadi, MAHASISWA SEMESTER 7 UIN SMH BANTEN.">
+  <title>Tri Ahadi | Portofolio</title>
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%233D4DFF'/%3E%3Cstop offset='100%25' stop-color='%236D4DFF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='32' cy='32' r='32' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23fff' font-family='system-ui,sans-serif' font-weight='800' font-size='26'%3ETA%3C/text%3E%3C/svg%3E">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Tri Ahadi | Portofolio">
+  <meta property="og:description" content="Portofolio Tri Ahadi, mahasiswa Informatika UIN SMH Banten.">
+  <meta property="og:image" content="foto-profil.jpg">
+  <script>
+    document.documentElement.classList.add('js');
+    // Jaga-jaga: kalau script.js gagal atau lambat dimuat, tampilkan semua konten setelah 3 detik
+    setTimeout(function () {
+      if (!document.documentElement.classList.contains('js-ready')) {
+        document.documentElement.classList.add('no-reveal');
+      }
+    }, 3000);
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <a class="skip" href="#konten">Lewati ke konten utama</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Navigasi utama">
+      <a class="logo" href="#beranda" aria-label="Tri Ahadi, kembali ke beranda">TA</a>
+      <div class="nav-links">
+        <span class="nav-blob" aria-hidden="true"></span>
+        <a href="#tentang"><svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="7" r="4" />
+            <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+          </svg><span>Tentang</span></a>
+        <a href="#keahlian"><svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z" />
+          </svg><span>Keahlian</span></a>
+        <a href="#pengalaman"><svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+            <rect width="20" height="14" x="2" y="6" rx="2" />
+          </svg><span>Pengalaman</span></a>
+        <a href="#projek"><svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z" />
+          </svg><span>Projek</span></a>
+        <a href="#karya"><svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 7v14" />
+            <path
+              d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+          </svg><span>Karya</span></a>
+        <a href="#sertifikat"><svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" />
+            <circle cx="12" cy="8" r="6" />
+          </svg><span>Sertifikat</span></a>
+        <a href="#kontak"><svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+          </svg><span>Kontak</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="konten">
+    <section class="hero wrap" id="beranda" aria-labelledby="judul">
+      <div class="hero-copy">
+        <h1 id="judul" data-reveal>Tri Ahadi</h1>
+        <p class="intro" data-reveal>MUSUH KEJAHATAN KEKASIH KEBENARAN.</p>
+        <div class="actions" data-reveal>
+          <a class="btn btn-main" href="#pengalaman">Lihat pengalaman</a>
+          <a class="btn btn-ghost" href="#kontak">Hubungi saya</a>
+        </div>
+      </div>
+
+      <figure class="photo" data-reveal>
+        <span class="initials" aria-hidden="true">TA</span>
+        <img src="foto-profil.jpg" alt="Foto Tri Ahadi" width="560" height="700" fetchpriority="high"
+          onerror="this.remove()">
+      </figure>
+    </section>
+
+    <section class="wrap section about" id="tentang" aria-labelledby="h-tentang">
+      <h2 id="h-tentang" data-reveal>Tentang saya</h2>
+      <div class="about-grid">
+        <p class="lead" data-reveal>Saya Tri Ahadi, mahasiswa semester 7 Informatika di UIN Sultan Maulana Hasanuddin
+          Banten. Saya tertarik pada pengembangan web, desain UI/UX, dan aplikasi mobile. Saya senang belajar membuat
+          teknologi yang mudah digunakan, nyaman dilihat, dan bermanfaat bagi penggunanya..</p>
+        <div class="edu-list">
+          <div class="card edu" data-reveal>
+            <p class="tile-label">Pendidikan</p>
+            <h3>S1 Informatika</h3>
+            <p>UIN Sultan Maulana Hasanuddin Banten</p>
+          </div>
+          <div class="card edu" data-reveal>
+            <p class="tile-label">Sebelumnya</p>
+            <h3>Teknik Komputer Jaringan</h3>
+            <p>SMKN 4 Kota Serang</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="keahlian" aria-labelledby="h-keahlian">
+      <h2 id="h-keahlian" data-reveal>Keahlian</h2>
+      <ul class="skills">
+        <li data-reveal><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24">
+              <path d="m16 18 6-6-6-6" />
+              <path d="m8 6-6 6 6 6" />
+            </svg></span>Web Development</li>
+        <li data-reveal><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24">
+              <circle cx="13.5" cy="6.5" r=".5" />
+              <circle cx="17.5" cy="10.5" r=".5" />
+              <circle cx="8.5" cy="7.5" r=".5" />
+              <circle cx="6.5" cy="12.5" r=".5" />
+              <path
+                d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z" />
+            </svg></span>UI/UX Design</li>
+        <li data-reveal><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24">
+              <rect width="14" height="20" x="5" y="2" rx="2" ry="2" />
+              <path d="M12 18h.01" />
+            </svg></span>Mobile Development</li>
+      </ul>
+    </section>
+
+    <section class="wrap section" id="pengalaman" aria-labelledby="h-pengalaman">
+      <h2 id="h-pengalaman" data-reveal>Pengalaman</h2>
+      <article class="card exp" data-reveal>
+        <div class="exp-head">
+          <div>
+            <h3>Peserta Magang MBKM</h3>
+            <p class="org">BRIN, Pusat Riset Sains Data dan Informasi (PRSDI)</p>
+          </div>
+          <p class="chips"><span>Semester Genap 2025/2026</span><span>Kelompok riset HCI dan Visualisasi</span></p>
+        </div>
+        <p>Bergabung dalam kelompok riset Human-Computer Interaction dan Visualisasi, dengan fokus pada pengalaman
+          pengguna di platform digital.</p>
+        <div class="sub">
+          <h4>Proyek magang</h4>
+          <p>Prototipe onboarding berbasis avatar budaya Sunda untuk platform pembelajaran asinkron berbasis web.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="wrap section" id="projek" aria-labelledby="h-projek">
+      <h2 id="h-projek" data-reveal>Projek</h2>
+      <div class="works">
+        <article class="card work" data-reveal data-preview>
+          <div class="thumb-cert thumb-fit" style="--img: url('onboarding-sunda.jpg')">
+            <img src="onboarding-sunda.jpg"
+              alt="Tampilan beranda platform Sistem Pembelajaran Digital dengan ilustrasi avatar budaya Sunda di samping tagline Belajar Sesuai Ritmemu"
+              loading="lazy">
+          </div>
+          <div class="work-body">
+            <h3>Onboarding avatar budaya Sunda</h3>
+            <p>Prototipe alur pengenalan awal dengan avatar bertema budaya Sunda untuk platform pembelajaran asinkron
+              berbasis web, dikerjakan saat magang di BRIN.</p>
+            <p class="chips"><span>HCI</span><span>Prototipe</span><span>Web</span></p>
+            <button class="peek" type="button">Lihat Detail <span aria-hidden="true">→</span></button>
+          </div>
+        </article>
+
+        <article class="card work" data-reveal data-preview
+          data-desc="Penelitian ini bertujuan merancang dan mengimplementasikan prototipe Smart Cash Payment berbasis mikrokontroler Arduino Uno. Sistem mengintegrasikan modul RFID untuk autentikasi pengguna, keypad untuk memasukkan nominal pembayaran, dan LCD untuk menampilkan informasi transaksi secara real-time. Hasil pengujian menunjukkan sistem beroperasi dengan baik, responsif, dan akurat, serta cocok untuk kantin sekolah, koperasi, atau transaksi mikro lainnya.">
+          <div class="thumb-cert thumb-fit" style="--img: url('smart-cash-payment.jpg')">
+            <img src="smart-cash-payment.jpg"
+              alt="Rangkaian prototipe Smart Cash Payment dengan Arduino Uno, modul RFID RC522, keypad 4x4, dan LCD"
+              loading="lazy">
+          </div>
+          <div class="work-body">
+            <h3>Smart Cash Payment berbasis RFID</h3>
+            <p>Prototipe pembayaran non-tunai berbasis Arduino Uno dengan RFID, keypad, dan LCD.</p>
+            <p class="chips"><span>Arduino Uno</span><span>RFID</span></p>
+            <button class="peek" type="button">Lihat Detail <span aria-hidden="true">→</span></button>
+          </div>
+        </article>
+
+        <article class="card work" data-reveal data-preview
+          data-desc="Merancang UI/UX aplikasi mobile pemesanan makanan yang intuitif untuk UMKM Nasi Uduk dan Ketoprak Bangmar di Kota Serang. Kebutuhan pelanggan digali lewat observasi langsung dan wawancara dengan pemilik usaha dan pelanggan, lalu dirancang di Figma dari wireframe hingga mockup. Hasilnya berupa rancangan aplikasi dengan navigasi mudah, visualisasi menu menarik, dan sistem pemesanan yang terstruktur. Dikerjakan berdua bersama teman.">
+          <div class="thumb-cert thumb-fit" style="--img: url('bangmar-ui.png')">
+            <img src="bangmar-ui.png"
+              alt="Tampilan awal aplikasi mobile pemesanan ketoprak BANGMAR dengan gerobak ketoprak dan tombol Get Started"
+              loading="lazy">
+          </div>
+          <div class="work-body">
+            <h3>UI/UX Aplikasi Pemesanan Makanan BANGMAR</h3>
+            <p>Perancangan UI/UX aplikasi mobile pemesanan makanan untuk UMKM Nasi Uduk dan Ketoprak Bangmar di Kota
+              Serang, dibuat di Figma. Dikerjakan berdua bersama teman.</p>
+            <p class="chips"><span>Figma</span><span>UI/UX</span><span>Mobile</span></p>
+            <button class="peek" type="button">Lihat Detail <span aria-hidden="true">→</span></button>
+          </div>
+        </article>
+
+
+      </div>
+    </section>
+
+    <section class="wrap section" id="karya" aria-labelledby="h-karya">
+      <h2 id="h-karya" data-reveal>Karya</h2>
+      <div class="works works-2">
+        <article class="card work" data-reveal data-preview
+          data-desc="Merancang dan mengembangkan sistem informasi berbasis web untuk mengelola kritik dan saran mahasiswa secara efisien, guna meningkatkan komunikasi mahasiswa dengan pihak kampus. Dikembangkan dengan metode Waterfall memakai PHP, MySQL, dan Bootstrap, lalu diuji dengan Black Box. Fitur utamanya mencakup autentikasi pengguna, pengelolaan kritik dan saran per kategori, notifikasi otomatis, dan pelacakan status tanggapan. Terbit di Journal of Applied Computing and Digital Information (JACODI) Vol. 1 No. 2, Desember 2025, ditulis bersama enam penulis lain.">
+          <div class="thumb-cert thumb-fit" style="--img: url('jurnal-jacodi.jpg')">
+            <img src="jurnal-jacodi.jpg"
+              alt="Halaman pertama artikel Sistem Informasi Kritik dan Saran Mahasiswa Berbasis Web di Journal of Applied Computing and Digital Information, Vol. 1 No. 2, Desember 2025"
+              loading="lazy">
+          </div>
+          <div class="work-body">
+            <h3>Sistem Informasi Kritik dan Saran Mahasiswa Berbasis Web</h3>
+            <p>Artikel jurnal tentang sistem informasi berbasis web untuk mengelola kritik dan saran mahasiswa, terbit
+              di JACODI Vol. 1 No. 2, Desember 2025.</p>
+            <p class="chips"><span>Jurnal</span><span>JACODI</span><span>2025</span></p>
+            <button class="peek" type="button">Lihat Detail <span aria-hidden="true">→</span></button>
+          </div>
+          <a class="btn btn-ghost" href="https://garuda.kemdiktisaintek.go.id/documents/detail/6475423" target="_blank"
+            rel="noopener noreferrer" hidden>Lihat di Garuda</a>
+        </article>
+        <article class="card work" data-reveal data-preview
+          data-desc="Penelitian ini merancang UI/UX aplikasi mobile pemesanan makanan yang intuitif untuk UMKM Nasi Uduk dan Ketoprak Bangmar di Kota Serang. Kebutuhan konsumen digali lewat observasi langsung serta wawancara mendalam dengan pemilik usaha dan pelanggan, lalu dianalisis untuk menyusun user flow dan arsitektur informasi. Perancangan dilakukan di Figma, dari wireframe hingga mockup. Hasilnya berupa rancangan aplikasi dengan navigasi mudah, visualisasi menu yang menarik, dan sistem pemesanan yang terstruktur. Terbit di Journal of Artificial Intelligence and Digital Business (RIGGS) Vol. 4 No. 4, 2026, hlm. 12803-12812, ditulis bersama Reza Syafrizal dan Amar Ferdiansyah.">
+          <div class="thumb-cert thumb-fit" style="--img: url('jurnal-riggs.jpg')">
+            <img src="jurnal-riggs.jpg"
+              alt="Halaman pertama artikel Transformasi Digital UMKM: Perancangan UI/UX Berbasis Aplikasi Mobile Pemesanan Makanan Online BANGMAR di jurnal RIGGS, Vol. 4 No. 4, 2026"
+              loading="lazy">
+          </div>
+          <div class="work-body">
+            <h3>Transformasi Digital UMKM: Perancangan UI/UX Berbasis Aplikasi Mobile Pemesanan Makanan Online BANGMAR
+            </h3>
+            <p>Artikel jurnal tentang perancangan UI/UX aplikasi mobile pemesanan makanan untuk UMKM Bangmar, terbit di
+              RIGGS Vol. 4 No. 4, 2026.</p>
+            <p class="chips"><span>Jurnal</span><span>RIGGS</span><span>2026</span></p>
+            <button class="peek" type="button">Lihat Detail <span aria-hidden="true">→</span></button>
+          </div>
+
+          <a class="btn btn-ghost" href="https://journal.ilmudata.co.id/index.php/RIGGS/article/view/5789"
+            target="_blank" rel="noopener noreferrer" hidden>Lihat di RIGGS</a>
+        </article>
+      </div>
+
+    </section>
+
+    <section class="wrap section" id="sertifikat" aria-labelledby="h-sertifikat">
+      <h2 id="h-sertifikat" data-reveal>Sertifikat</h2>
+      <div class="works">
+        <article class="card work" data-reveal data-preview
+          data-desc="Sertifikat penyelesaian Program Magang BRIN Semester Genap 2025/2026 di Pusat Riset Sains Data dan Informasi, diperoleh setelah menjalani magang MBKM.">
+          <div class="thumb-cert thumb-doc" style="--img: url('sertifikat-brin.jpg')">
+            <img src="sertifikat-brin.jpg" alt="Sertifikat Program Magang BRIN atas nama Tri Ahadi" loading="lazy">
+          </div>
+          <div class="work-body">
+            <h3>Sertifikat Program Magang BRIN</h3>
+            <p>Sertifikat penyelesaian magang MBKM di Pusat Riset Sains Data dan Informasi, Badan Riset dan Inovasi
+              Nasional.</p>
+            <p class="chips"><span>2026</span><span>BRIN</span><span>MBKM</span></p>
+            <button class="peek" type="button">Lihat Detail <span aria-hidden="true">→</span></button>
+          </div>
+        </article>
+
+        <article class="card work" data-reveal data-preview
+          data-desc="Sertifikat kompetensi kelulusan kelas Belajar Dasar Pemrograman JavaScript dari Dicoding Indonesia.">
+          <div class="thumb-cert thumb-fit" style="--img: url('sertifikat-dicoding-js.jpg')">
+            <img src="sertifikat-dicoding-js.jpg"
+              alt="Sertifikat Dicoding Belajar Dasar Pemrograman JavaScript atas nama Tri Ahadi" loading="lazy">
+          </div>
+          <div class="work-body">
+            <h3>Belajar Dasar Pemrograman JavaScript</h3>
+            <p>Sertifikat kompetensi kelulusan kelas dari Dicoding Indonesia.</p>
+            <p class="chips"><span>2025</span><span>Dicoding</span><span>JavaScript</span></p>
+            <button class="peek" type="button">Lihat Detail <span aria-hidden="true">→</span></button>
+          </div>
+        </article>
+
+        <article class="card work" data-reveal data-preview
+          data-desc="Sertifikat kompetensi kelulusan kelas Belajar Dasar Cloud dan Gen AI di AWS dari Dicoding Indonesia.">
+          <div class="thumb-cert thumb-fit" style="--img: url('sertifikat-dicoding.jpg')">
+            <img src="sertifikat-dicoding.jpg"
+              alt="Sertifikat Dicoding Belajar Dasar Cloud dan Gen AI di AWS atas nama Tri Ahadi" loading="lazy">
+          </div>
+          <div class="work-body">
+            <h3>Belajar Dasar Cloud dan Gen AI di AWS</h3>
+            <p>Sertifikat kompetensi kelulusan kelas dari Dicoding Indonesia.</p>
+            <p class="chips"><span>2025</span><span>Dicoding</span><span>AWS</span></p>
+            <button class="peek" type="button">Lihat Detail <span aria-hidden="true">→</span></button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="wrap section" id="kontak" aria-labelledby="h-kontak">
+      <div class="contact" data-reveal>
+        <h2 id="h-kontak">Lets go kita kenalan</h2>
+        <p>Punya ide seru atau ajakan kolaborasi? Atau sekadar ingin menyapa dan bertukar cerita soal teknologi dan
+          desain? Pilih kanal favoritmu, saya senang mendengar kabar darimu.</p>
+        <ul class="social">
+          <li><a data-link="whatsapp" href="#kontak"><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+              </svg>WhatsApp</a></li>
+          <li><a data-link="instagram" href="#kontak"><svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <path d="M17.5 6.5h.01" />
+              </svg>Instagram</a></li>
+          <li><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=triahadi70@gmail.com" target="_blank"
+              rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+              </svg>Email</a></li>
+        </ul>
+        <p class="link-status" id="link-status" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot wrap">
+    <p>Tri Ahadi, Informatika UIN SMH Banten</p>
+    <a href="#beranda">Kembali ke atas</a>
+  </footer>
+
+  <dialog class="modal" id="modal" aria-labelledby="m-title">
+    <button class="modal-close" type="button" id="m-close" aria-label="Tutup detail"><svg viewBox="0 0 24 24"
+        aria-hidden="true">
+        <path d="M18 6 6 18" />
+        <path d="m6 6 12 12" />
+      </svg></button>
+    <div class="modal-media" id="m-media"></div>
+    <div class="modal-body">
+      <p class="modal-kind" id="m-kind"></p>
+      <h3 id="m-title"></h3>
+      <p class="modal-desc" id="m-desc"></p>
+      <p class="chips" id="m-tags"></p>
+      <a class="btn btn-main" id="m-link" hidden target="_blank" rel="noopener noreferrer">Buka tautan</a>
+    </div>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+
+</html>
